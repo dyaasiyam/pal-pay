@@ -1,6 +1,10 @@
 /* body{
     background-color: #a12280;
 } */
+html, body{
+  height: auto !important;
+  overflow-x: hidden;
+}
 header{
     background-color: #a12280;
 }
@@ -18,4 +22,5 @@ footer{
 }
 body main{
     overflow: hidden;
+
 }
